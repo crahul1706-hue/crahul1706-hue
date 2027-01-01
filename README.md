@@ -1,6 +1,6 @@
 # Hi, I'm an Electronics & Communication Engineer 👋
 
-### Embedded Systems | FPGA | VLSI | PCB Design
+### Embedded Systems | Hardware Engineering | FPGA | VLSI | PCB Design
 
 I'm an Electronics and Communication Engineering graduate focused on developing practical hardware and embedded solutions.
 
